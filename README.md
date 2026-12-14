@@ -1,12 +1,15 @@
 # Hola, soy Rocio Solé
 Estudiante de Ingeniería en Software en la Universidad Siglo 21 (Córdoba, Argentina) enfocada en Desarrollo Web, Python y Automatización.
 Me gusta construir herramientas prácticas, limpias y testeadas que resuelvan problemas reales.
+Portfolio web:rocioosole.github.io
 
 ### Proyectos Destacados
 
 - **[Slack Agenda Bot](https://github.com/rocioosole/Slack-agenda-bot)** — Bot de Slack en Python (`slack_bolt`, Socket Mode, SQLite, APScheduler) con recordatorios automáticos 24 h antes, **14 tests en `pytest`** y **GitHub Actions (CI)**.
 - **[Plan de Estudios Interactivo & Simulador](https://rocioosole.github.io/Plan-de-estudio-web/)** ([código](https://github.com/rocioosole/Plan-de-estudio-web)) — Web responsive con personalización de colores en vivo, gráficos dinámicos (`Chart.js`), exportación a Excel (`.xlsx`) y simulador del bot de Slack.
 - **Pasantix** *(en desarrollo)* — Plataforma full-stack para gestión de pasantías y primer empleo (`React`, `TypeScript`, `Tailwind CSS`, `PostgreSQL / Supabase`, `Mercado Pago`).
+- **[Cuentas Claras — Divisor de Gastos](https://rocioosole.github.io/divisor-de-gastos/)** ([código](https://github.com/rocioosole/divisor-de-gastos)) — Web app con algoritmo greedy de simplificación de deudas para calcular la mínima cantidad de transferencias y exportar resumen a WhatsApp.
+- **[JobTracker — Seguimiento de Postulaciones](https://rocioosole.github.io/job-tracker/)** ([código](https://github.com/rocioosole/job-tracker)) — Dashboard con sidebar fija para organizar postulaciones, alertas de seguimiento (+7d), exportación a CSV y gráficos con `Chart.js`.
 
 ### Tecnologías y Herramientas
 
