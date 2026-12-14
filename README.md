@@ -11,6 +11,7 @@ Portfolio web:https://rocioosole.github.io/
 - **Pasantix** *(en desarrollo)* — Plataforma full-stack para gestión de pasantías y primer empleo (`React`, `TypeScript`, `Tailwind CSS`, `PostgreSQL / Supabase`, `Mercado Pago`).
 - **[Cuentas Claras — Divisor de Gastos](https://rocioosole.github.io/divisor-de-gastos/)** ([código](https://github.com/rocioosole/divisor-de-gastos)) — Web app con algoritmo greedy de simplificación de deudas para calcular la mínima cantidad de transferencias y exportar resumen a WhatsApp.
 - **[JobTracker — Seguimiento de Postulaciones](https://rocioosole.github.io/job-tracker/)** ([código](https://github.com/rocioosole/job-tracker)) — Dashboard con sidebar fija para organizar postulaciones, alertas de seguimiento (+7d), exportación a CSV y gráficos con `Chart.js`.
+- **[Ahorcado Interactivo](https://rocioosole.github.io/ahorcado/)** ([código](https://github.com/rocioosole/ahorcado)) — Juego web con personaje 3D en SVG, 8 categorías temáticas, sistema de pistas y racha de victorias en `LocalStorage`.
 
 ### Tecnologías y Herramientas
 
