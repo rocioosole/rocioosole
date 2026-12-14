@@ -1,7 +1,8 @@
 # Hola, soy Rocio Solé
 Estudiante de Ingeniería en Software en la Universidad Siglo 21 (Córdoba, Argentina) enfocada en Desarrollo Web, Python y Automatización.
 Me gusta construir herramientas prácticas, limpias y testeadas que resuelvan problemas reales.
-Portfolio web:rocioosole.github.io
+
+Portfolio web:https://rocioosole.github.io/
 
 ### Proyectos Destacados
 
